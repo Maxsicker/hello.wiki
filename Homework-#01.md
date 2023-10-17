@@ -32,9 +32,18 @@
 
 3. 지오레퍼런싱 수행하기
 
-![image](https://github.com/Maxsicker/hello/assets/123224435/4b08e682-1044-47f7-9ec7-918b6e806987)
+적당한 부산시 지도를 찾아왔습니다.
 
+![부산시_지도5](https://github.com/Maxsicker/hello/assets/123224435/6ad7dcb9-7260-4d35-a4e0-c5dc673ab512)
 
+gcp점 10개를 찍고 지오레퍼런싱을 하였습니다
 
+![image](https://github.com/Maxsicker/hello/assets/123224435/622c8ee7-4290-470a-be64-928d08865dc6)
+
+결과는 다음과 같습니다.
+
+![image](https://github.com/Maxsicker/hello/assets/123224435/be14f351-e642-46c3-8ff2-34c09604f595)
+
+GIS 부산시 행정구역 데이터와 비교해보면 지오레퍼런싱이 정밀하게 되지는 않았습니다. gcp를 손으로 지정했던 것과 이미지 파일의 화질이 별로 좋지 않았던 것을 원인으로 볼 수 있을거 같습니다.
 
 
