@@ -30,8 +30,9 @@
 
 ![image](https://github.com/Maxsicker/hello/assets/123224435/be1cbbcc-484b-4e8e-853a-d4afecf8dbdf)
 
+3. 지오레퍼런싱 수행하기
 
-
+![image](https://github.com/Maxsicker/hello/assets/123224435/4b08e682-1044-47f7-9ec7-918b6e806987)
 
 
 
